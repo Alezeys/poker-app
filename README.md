@@ -1,1 +1,1 @@
-# poker-app
+# poker-analysis-app
